@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+
+# LabVIEW (lokale Zustandsdateien, Build-Ausgaben, Backups)
+builds/
+*.lvlps
+*.aliases
+*.UserState
+*.viTmp
+_backup/
